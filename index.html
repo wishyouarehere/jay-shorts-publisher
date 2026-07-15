@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jay-shorts-publisher</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color: #1a1a2e; background: #fafafa; line-height: 1.7; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
+  header { border-bottom: 1px solid #e2e2ea; padding-bottom: 32px; margin-bottom: 40px; }
+  h1 { font-size: 2rem; letter-spacing: -0.02em; }
+  .tagline { color: #555; margin-top: 8px; font-size: 1.05rem; }
+  h2 { font-size: 1.2rem; margin: 36px 0 12px; letter-spacing: -0.01em; }
+  p, li { color: #333; }
+  ul { padding-left: 22px; margin: 10px 0; }
+  .card { background: #fff; border: 1px solid #e2e2ea; border-radius: 10px; padding: 24px 28px; margin: 18px 0; }
+  nav a { display: inline-block; margin-right: 20px; color: #3b3bd4; font-weight: 600; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid #e2e2ea; color: #666; font-size: 0.9rem; }
+  footer a { color: #3b3bd4; }
+  code { background: #f0f0f5; padding: 1px 6px; border-radius: 4px; font-size: 0.92em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>jay-shorts-publisher</h1>
+    <p class="tagline">A personal, single-user command-line tool that publishes short vertical videos to its owner's own YouTube channel.</p>
+    <nav style="margin-top:18px">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <h2>What this tool is</h2>
+  <p>jay-shorts-publisher is a private automation tool built and operated by Hongseok Jang, an individual content creator. It renders short vertical typography videos (Shorts) from the owner's own long-form essays and uploads them, on a fixed weekly schedule, to the owner's own YouTube channel:
+  <a href="https://www.youtube.com/@hongseokjang2594">youtube.com/@hongseokjang2594</a>.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">How it uses YouTube API Services</h2>
+    <ul>
+      <li><strong>Uploads</strong> — <code>videos.insert</code> uploads the rendered video files to the owner's channel and sets their title and description.</li>
+      <li><strong>Statistics</strong> — <code>videos.list</code> reads back basic public statistics (view, like, comment counts) of the owner's own uploads to track their performance.</li>
+    </ul>
+    <p>The tool runs on the owner's personal computer as a command-line application. It has no public-facing service, no third-party users, and collects no data about any other user or channel.</p>
+  </div>
+
+  <h2>Who can use it</h2>
+  <p>Only the owner. Authorization is granted through Google OAuth 2.0 by the owner's own Google account, and the tool operates exclusively on the channel that account owns. The tool is not distributed, sold, or offered to anyone else.</p>
+
+  <footer>
+    <p>Operated by Hongseok Jang &middot; Contact: <a href="mailto:wishyouarehere@gmail.com">wishyouarehere@gmail.com</a></p>
+    <p style="margin-top:6px"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
+  </footer>
+</div>
+</body>
+</html>

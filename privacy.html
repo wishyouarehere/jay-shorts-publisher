@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — jay-shorts-publisher</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color: #1a1a2e; background: #fafafa; line-height: 1.7; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
+  header { border-bottom: 1px solid #e2e2ea; padding-bottom: 24px; margin-bottom: 32px; }
+  h1 { font-size: 1.7rem; letter-spacing: -0.02em; }
+  .meta { color: #666; margin-top: 6px; font-size: 0.95rem; }
+  h2 { font-size: 1.15rem; margin: 32px 0 10px; letter-spacing: -0.01em; }
+  p, li { color: #333; }
+  ul { padding-left: 22px; margin: 10px 0; }
+  a { color: #3b3bd4; }
+  nav a { font-weight: 600; text-decoration: none; margin-right: 20px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #e2e2ea; color: #666; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Privacy Policy</h1>
+    <p class="meta">jay-shorts-publisher &middot; Last updated: July 16, 2026</p>
+    <nav style="margin-top:14px"><a href="index.html">Home</a><a href="terms.html">Terms of Service</a></nav>
+  </header>
+
+  <p>jay-shorts-publisher ("the tool") is a personal, single-user command-line application operated by Hongseok Jang ("the operator"). This policy describes what data the tool accesses, stores, and shares. Because the tool is used only by its operator and serves no third parties, the scope of data handling is intentionally minimal.</p>
+
+  <h2>1. Use of YouTube API Services</h2>
+  <p>The tool uses <strong>YouTube API Services</strong> to upload videos to the operator's own YouTube channel and to read basic statistics of those uploads. By using YouTube API Services, users of this tool (i.e., the operator) are also agreeing to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of information is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>2. What data the tool accesses</h2>
+  <ul>
+    <li><strong>Authorized data (own account only):</strong> the tool uploads videos and sets their metadata via <code>videos.insert</code>, and reads public statistics (view, like, comment counts) of the operator's own videos via <code>videos.list</code>, using OAuth scopes <code>youtube.upload</code> and <code>youtube.readonly</code>.</li>
+    <li><strong>No third-party data:</strong> the tool does not access, collect, or process any data about any other user, channel, or video.</li>
+  </ul>
+
+  <h2>3. What data the tool stores</h2>
+  <ul>
+    <li>An OAuth 2.0 token authorizing access to the operator's own account, stored as a local file on the operator's personal computer with restricted file permissions.</li>
+    <li>Identifiers (video IDs) and public statistics of the operator's own uploads, stored in local files/databases on the same personal computer.</li>
+  </ul>
+  <p>The tool does not use cookies, tracking pixels, analytics services, or advertising services. No data is stored on any server.</p>
+
+  <h2>4. Data sharing</h2>
+  <p>No data accessed through YouTube API Services is shared, transferred, sold, or disclosed to any third party, internal or external. All data remains on the operator's personal computer.</p>
+
+  <h2>5. Data retention and deletion</h2>
+  <p>Stored data (tokens, video IDs, statistics) is kept only as long as it is useful for operating the tool and is deleted by the operator by removing the corresponding local files. Statistics older than 30 days may be refreshed or discarded at any time.</p>
+
+  <h2>6. Revoking access</h2>
+  <p>API access can be revoked at any time by removing the tool's access on the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. Revoking access immediately prevents the tool from making further API calls; the locally stored token can then be deleted.</p>
+
+  <h2>7. Contact</h2>
+  <p>For any questions about this policy or the data handled by the tool, contact the operator at <a href="mailto:wishyouarehere@gmail.com">wishyouarehere@gmail.com</a>.</p>
+
+  <footer>
+    <p>Operated by Hongseok Jang &middot; <a href="index.html">jay-shorts-publisher</a></p>
+  </footer>
+</div>
+</body>
+</html>
